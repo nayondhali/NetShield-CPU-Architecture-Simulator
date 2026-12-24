@@ -1,0 +1,11 @@
+Go to new terminal of your vs code after opening this file and then open a new terminal
+ then peste this command in the terminal and hit enter
+
+
+(●'◡'●) Copy this Command And paste it in the terminal (●'◡'●)
+
+
+cd "C:\Users\nayon\OneDrive\Desktop\NetShield_Architecture_Simulator\NetShield_Architecture_Simulator"
+.\run_windows.bat
+
+
